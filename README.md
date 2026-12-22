@@ -2,8 +2,8 @@
 
 Jogo de tabuleiro em terminal desenvolvido em **C**, utilizando um **TAD de Pilha Dinâmica** para representar e empilhar as peças no tabuleiro.
 
-![Preview do jogo](docs/tabini10x10.png)
-![Resultado final do jogo](docs/resfim10x10.png)
+![Preview do jogo](docs/tabini7x7.png)
+![Resultado final do jogo](docs/resfim7x7.png)
 
 ## Regras e controles
 
