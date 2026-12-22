@@ -1,0 +1,16 @@
+# Executáveis e compilados
+bin/
+obj/
+*.o
+*.out
+*.exe
+jogo
+
+# Arquivos locais do Code::Blocks
+*.depend
+*.layout
+
+# Editores / Sistema
+.vscode/
+.DS_Store
+Thumbs.db

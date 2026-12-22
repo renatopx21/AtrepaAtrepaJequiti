@@ -18,6 +18,8 @@ struct peca{
     char letra;
 };
 
+typedef struct elemento Elemento;
+
 typedef struct elemento *Pilha;
 
 Pilha* criar();
@@ -26,6 +28,8 @@ int inserir(Pilha*,struct peca);
 int remover(Pilha*);
 int acessar(Pilha*, struct peca*);
 void destruir(Pilha*);
-
-void printaMatriz(Pilha*,int);
-Pilha *criamtrz(int, int);
+void printaPeca(struct peca);
+int printaMonteMnr(Pilha);
+int colocaremcima(Pilha *,Pilha *);
+int tamanho(Pilha *);
+char letra(Pilha *);
