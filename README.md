@@ -20,7 +20,7 @@ Jogo de tabuleiro em terminal desenvolvido em **C**, utilizando um **TAD de Pilh
 
 ## Regras e controles
 
-- **Tabuleiro:** dimensão $N \times N$ escolhida no início (entre `5` e `10`).
+- **Tabuleiro:** dimensão `N×N` escolhida no início (entre `5` e `10`).
 - **Jogadores:** de `2` a `4` (`A`, `B`, `C` e `D`, diferenciados por cor).
 - **Movimento:**
   1. Informe a **linha** (`1–N`) e a **coluna** (`a–...`) da sua pilha.
